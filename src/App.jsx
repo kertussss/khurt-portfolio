@@ -24,11 +24,13 @@ function App() {
     return () => observer.disconnect()
   }, [])
 
-  if (window.location.pathname === "/borrow-buddies") {
+  const currentPath = window.location.pathname.replace(/\/+$/, "")
+
+  if (currentPath.endsWith("/borrow-buddies")) {
     return <BorrowBuddies />
   }
 
-  if (window.location.pathname === "/rgr-case-study") {
+  if (currentPath.endsWith("/rgr-case-study")) {
     return <RgrCaseStudy />
   }
   return (
@@ -196,7 +198,7 @@ className="hero-photo relative z-10 h-[420px] max-w-full object-contain object-b
       </div>
 
       <a
-        href={`${import.meta.env.BASE_URL}borrow-buddies`}
+        href={`${import.meta.env.BASE_URL}borrow-buddies/`}
         className="mt-6 inline-block rounded-full bg-lime-400 px-5 py-2.5 text-sm font-semibold text-black transition hover:bg-lime-300"
       >
         View Project
@@ -247,7 +249,7 @@ className="hero-photo relative z-10 h-[420px] max-w-full object-contain object-b
       </p>
 
       <a
-        href={`${import.meta.env.BASE_URL}rgr-case-study`}
+        href={`${import.meta.env.BASE_URL}rgr-case-study/`}
         className="mt-6 inline-block rounded-full bg-lime-400 px-5 py-2.5 text-sm font-semibold text-black transition hover:bg-lime-300"
       >
         View Thesis Case Study
