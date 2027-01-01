@@ -4,37 +4,36 @@ function RgrCaseStudy() {
   const [selectedImage, setSelectedImage] = useState(null)
 
   const screenshots = [
-    {
-      image: "/rgr-dashboard.png",
-      title: "Clinic Dashboard",
-    },
-    {
-      image: "/patient-rec.png",
-      title: "Patient Records",
-    },
-    {
-      image: "/app-sched.png",
-      title: "Appointment and Schedule Management",
-    },
-    {
-      image: "/patient-manage.png",
-      title: "Patient Management",
-    },
-    {
-      image: "/payment-transac.png",
-      title: "Payment and Transactions",
-    },
-    {
-      image: "/mob-dashboard.png",
-      title: "Mobile Patient Dashboard",
-    },
-  ]
-
+  {
+    image: `${import.meta.env.BASE_URL}rgr-dashboard.png`,
+    title: "Clinic Dashboard",
+  },
+  {
+    image: `${import.meta.env.BASE_URL}patient-rec.png`,
+    title: "Patient Records",
+  },
+  {
+    image: `${import.meta.env.BASE_URL}app-sched.png`,
+    title: "Appointment and Schedule Management",
+  },
+  {
+    image: `${import.meta.env.BASE_URL}patient-manage.png`,
+    title: "Patient Management",
+  },
+  {
+    image: `${import.meta.env.BASE_URL}payment-transac.png`,
+    title: "Payment and Transactions",
+  },
+  {
+    image: `${import.meta.env.BASE_URL}mob-dashboard.png`,
+    title: "Mobile Patient Dashboard",
+  },
+]
   return (
     <div className="min-h-screen bg-[#050805] px-6 py-10 text-white lg:px-10">
       <div className="mx-auto max-w-6xl">
         <a
-          href="/"
+          href={import.meta.env.BASE_URL}
           className="inline-block rounded-full border border-white/20 px-5 py-2.5 text-sm text-gray-300 transition hover:border-lime-400 hover:text-lime-400"
         >
           ← Back to Portfolio

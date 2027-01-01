@@ -4,37 +4,36 @@ import { useState } from "react"
 function BorrowBuddies() {
   const [selectedImage, setSelectedImage] = useState(null)
   const screenshots = [
-    {
-      image: "/bb-Dashboard.png",
-      title: "Dashboard",
-    },
-    {
-      image: "/bb-Storage Inventory.png",
-      title: "Storage Inventory",
-    },
-    {
-      image: "/bb-Borrow Items.png",
-      title: "Borrow Items",
-    },
-    {
-      image: "/bb-Returned Items.png",
-      title: "Returned Items",
-    },
-    {
-      image: "/bb-Registered Students.png",
-      title: "Registered Students",
-    },
-    {
-      image: "/bb-Borrow History.png",
-      title: "Borrow History",
-    },
-  ]
-
+  {
+    image: `${import.meta.env.BASE_URL}bb-Dashboard.png`,
+    title: "Dashboard",
+  },
+  {
+    image: `${import.meta.env.BASE_URL}bb-Storage Inventory.png`,
+    title: "Storage Inventory",
+  },
+  {
+    image: `${import.meta.env.BASE_URL}bb-Borrow Items.png`,
+    title: "Borrow Items",
+  },
+  {
+    image: `${import.meta.env.BASE_URL}bb-Returned Items.png`,
+    title: "Returned Items",
+  },
+  {
+    image: `${import.meta.env.BASE_URL}bb-Registered Students.png`,
+    title: "Registered Students",
+  },
+  {
+    image: `${import.meta.env.BASE_URL}bb-Borrow History.png`,
+    title: "Borrow History",
+  },
+]
   return (
     <div className="min-h-screen bg-[#050805] px-6 py-10 text-white lg:px-10">
       <div className="mx-auto max-w-6xl">
         <a
-  href="/"
+  href={import.meta.env.BASE_URL}
           className="inline-block rounded-full border border-white/20 px-5 py-2.5 text-sm text-gray-300 transition hover:border-lime-400 hover:text-lime-400"
         >
           ← Back to Portfolio

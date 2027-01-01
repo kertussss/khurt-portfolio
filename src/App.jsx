@@ -108,10 +108,9 @@ function App() {
     <div className="absolute bottom-20 h-72 w-72 rounded-full bg-lime-400/20 blur-[110px]" />
 
     <img
-      src="/khurt-portrait.png"
+      src={`${import.meta.env.BASE_URL}khurt-portrait.png`}
       alt="Khurt Vasquez"
-      className="hero-photo relative z-10 h-full w-auto object-contain object-bottom drop-shadow-[0_0_35px_rgba(163,230,53,0.18)]"
-    />
+className="hero-photo relative z-10 h-[420px] max-w-full object-contain object-bottom drop-shadow-[0_0_35px_rgba(163,230,53,0.18)] sm:h-[500px] lg:h-full"    />
   </div>
 </section>
 
@@ -128,7 +127,7 @@ function App() {
   <div className="mt-10 grid gap-6 md:grid-cols-2">
     <div className="rounded-3xl border border-white/10 bg-white/[0.04] p-6 transition hover:border-lime-400/50">
       <img
-  src="/aether-logo.png"
+  src={`${import.meta.env.BASE_URL}aether-logo.png`}
   alt="Aether Foundation"
   className="mb-6 h-52 w-full rounded-2xl object-cover"
 />
@@ -168,7 +167,7 @@ function App() {
     <div className="rounded-3xl border border-white/10 bg-white/[0.04] p-6 transition hover:border-lime-400/50">
       <div className="mb-6 flex h-52 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-950/70 to-black">
         <img
-          src="/borrow-buddies-logo.png"
+          src={`${import.meta.env.BASE_URL}borrow-buddies-logo.png`}
           alt="Borrow Buddies Logo"
           className="h-40 w-40 object-contain"
         />
@@ -197,7 +196,7 @@ function App() {
       </div>
 
       <a
-        href="/borrow-buddies"
+        href={`${import.meta.env.BASE_URL}borrow-buddies`}
         className="mt-6 inline-block rounded-full bg-lime-400 px-5 py-2.5 text-sm font-semibold text-black transition hover:bg-lime-300"
       >
         View Project
@@ -223,7 +222,7 @@ function App() {
 
   <div className="rounded-3xl border border-lime-400/30 bg-white/[0.04] p-4 transition hover:border-lime-400/70">
     <img
-  src="/rgr-logo.png"
+  src={`${import.meta.env.BASE_URL}rgr-logo.png`}
   alt="RGR+ Clinic Management Platform"
   className="h-52 w-full rounded-2xl object-cover"
 />
@@ -248,7 +247,7 @@ function App() {
       </p>
 
       <a
-        href="/rgr-case-study"
+        href={`${import.meta.env.BASE_URL}rgr-case-study`}
         className="mt-6 inline-block rounded-full bg-lime-400 px-5 py-2.5 text-sm font-semibold text-black transition hover:bg-lime-300"
       >
         View Thesis Case Study
