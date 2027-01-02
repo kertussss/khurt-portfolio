@@ -318,14 +318,16 @@ className="hero-photo relative z-10 h-[420px] max-w-full object-contain object-b
 
        <section id="contact" className="mx-auto max-w-6xl px-6 py-24 lg:px-10">
   <div className="rounded-3xl border border-lime-400/30 bg-lime-400/[0.08] p-8 sm:p-10">
-    <p className="text-sm font-medium text-lime-400">Let’s connect</p>
+    <p className="text-sm font-medium text-lime-400">
+      Open to Opportunities
+    </p>
 
     <h2 className="mt-3 text-4xl font-semibold tracking-tight sm:text-5xl">
-      Let's Connect
+      Let&apos;s Connect
     </h2>
 
     <p className="mt-5 max-w-2xl leading-7 text-gray-400">
-      I am currently looking for an OJT opportunity where I can learn,
+      I&apos;m currently open to OJT opportunities where I can learn,
       contribute, and grow as a developer.
     </p>
 
